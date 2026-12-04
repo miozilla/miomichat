@@ -70,3 +70,5 @@ dist\miomichat.exe
 
 ![miomichat013.png](./media/miomichat013.png)
 
+## Related Project
+![vibecodeagycli 🐍⚙️📳](https://github.com/miozilla/vibecodeagycli)
