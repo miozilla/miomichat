@@ -14,8 +14,7 @@ dist\miomichat.exe
 ```
 
 ## Notes
-**Guardrails**
-Because demo AI Api is a shared public resource without authentication:
+**Guardrails** : Because demo AI Api is a shared public resource without authentication:
 - **POC Safeguard**: A local cooldown timer of **45 seconds** is enforced between successful user requests.
 - If a user sends another prompt before 45 seconds have passed, Miomichat blocks the request and calculates the remaining wait time:
   ```
