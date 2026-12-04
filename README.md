@@ -34,12 +34,15 @@ dist\miomichat.exe
 
 ![miomichat001.png](./media/miomichat001.png)
 
+## Architecture Diagram
 ![miomichat002.png](./media/miomichat002.png)
 
 ![miomichat003.png](./media/miomichat003.png)
 
+## Expected Output Design
 ![miomichat004.png](./media/miomichat004.png)
 
+## Miomichat Vibe Coding Implementation Demo
 ![miomichat005.png](./media/miomichat005.png)
 
 ![miomichat006.png](./media/miomichat006.png)
