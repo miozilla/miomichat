@@ -3,7 +3,8 @@ miomichat : | Miomichat | Lightweight CLI AI Chatbot Demo, Vibe Coding, Antigrav
 
 
 ## Objectives
-- To Demonstrate Vibe Coding Lightweight CLI AI Chatbot Project
+- To Demonstrate Vibe Coding Lightweight CLI AI Chatbot Project (version 1)
+- **Final Objective**: To Build one chatbot application (Miomichat), one unified user interface, multiple AI model providers, and the ability to switch between AI providers without changing the chatbot application.
 
 
 ## How Run Demo
@@ -42,6 +43,11 @@ dist\miomichat.exe
 ## Expected Output Design
 ![miomichat004.png](./media/miomichat004.png)
 
+
+## Miomichat – Model-Agnostic Multi-Provider AI Chatbot Architecture (Final Product)
+![miomichat014.png](./media/miomichat014.png)
+
+
 ## Miomichat Vibe Coding Implementation Demo
 ![miomichat005.png](./media/miomichat005.png)
 
@@ -60,3 +66,4 @@ dist\miomichat.exe
 ![miomichat012.png](./media/miomichat012.png)
 
 ![miomichat013.png](./media/miomichat013.png)
+
