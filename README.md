@@ -6,6 +6,27 @@ miomichat : | Miomichat | Lightweight CLI AI Chatbot Demo, Vibe Coding, Antigrav
 - To Demonstrate Vibe Coding Lightweight CLI AI Chatbot Project
 
 
+## How Run Demo
+Run the executable directly from Command Prompt:
+
+```cmd
+dist\miomichat.exe
+```
+
+## Notes
+**Guardrails**
+Because demo AI Api is a shared public resource without authentication:
+- **POC Safeguard**: A local cooldown timer of **45 seconds** is enforced between successful user requests.
+- If a user sends another prompt before 45 seconds have passed, Miomichat blocks the request and calculates the remaining wait time:
+  ```
+  Miomichat: Please wait 32 seconds before sending your next message.
+  ```
+- **API `Retry-After` Header**: If the upstream service returns HTTP `429 Too Many Requests` with a `Retry-After` header, Miomichat respects that header and sets the cooldown accordingly.
+- **Failed Requests**: Network timeouts and connection drops do not activate or extend the cooldown.
+- *Note: This cooldown is an application safeguard for this Proof of Concept; upstream limits may vary based on server capacity.*
+
+---
+
 ## Similar Skill Sets
 - Claude Code, Cursor / Grok Build
 
