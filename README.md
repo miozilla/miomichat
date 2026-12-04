@@ -47,6 +47,8 @@ dist\miomichat.exe
 ## Miomichat – Model-Agnostic Multi-Provider AI Chatbot Architecture (Final Product)
 ![miomichat014.png](./media/miomichat014.png)
 
+![miomichat015.png](./media/miomichat015.png)
+
 
 ## Miomichat Vibe Coding Implementation Demo
 ![miomichat005.png](./media/miomichat005.png)
