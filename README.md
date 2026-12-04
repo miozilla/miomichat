@@ -32,15 +32,16 @@ dist\miomichat.exe
 
 
 ## Miomichat
-
 ![miomichat001.png](./media/miomichat001.png)
 
-## Architecture Diagram
+![miomichat016.png](./media/miomichat016.png)
+
+## Demo Architecture Diagram
 ![miomichat002.png](./media/miomichat002.png)
 
 ![miomichat003.png](./media/miomichat003.png)
 
-## Expected Output Design
+## Demo Expected Output Design
 ![miomichat004.png](./media/miomichat004.png)
 
 
